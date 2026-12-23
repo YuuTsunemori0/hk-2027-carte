@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-10",
+  "updated": "2026-12-23",
   "types": {
     "food": {
       "label": "Food",
@@ -3104,6 +3104,194 @@
       "source": {
         "account": "@kuaile.x",
         "url": "https://www.instagram.com/p/DclMfDlTijH/"
+      }
+    },
+    {
+      "id": "halfway-coffee",
+      "name": "Halfway Coffee",
+      "type": "cafe",
+      "tags": [
+        "specialty",
+        "près de l'hôtel"
+      ],
+      "district": "Sheung Wan",
+      "address": "26 Upper Lascar Row (Cat Street), Tai Ping Shan",
+      "lat": 22.284661,
+      "lng": 114.149772,
+      "why": "Café de spécialité sur Cat Street, dans le carnet d'adresses de deux Hongkongais installés à Londres.",
+      "order": [],
+      "source": {
+        "account": "@11blab",
+        "url": "https://www.instagram.com/p/DgnEzn6iKXU/"
+      }
+    },
+    {
+      "id": "kusp-coffee",
+      "name": "KUSP Coffee",
+      "type": "cafe",
+      "tags": [
+        "specialty"
+      ],
+      "district": "Mong Kok",
+      "address": "Shop 7, G/F, Wah Lok Building, 7 Yim Po Fong St, Mong Kok",
+      "lat": 22.318004,
+      "lng": 114.173277,
+      "why": "Café de spécialité recommandé dans le même carnet d'adresses.",
+      "order": [],
+      "source": {
+        "account": "@11blab",
+        "url": "https://www.instagram.com/p/DgnEzn6iKXU/"
+      }
+    },
+    {
+      "id": "monocle-shop",
+      "name": "The Monocle Shop",
+      "type": "shopping",
+      "tags": [
+        "design",
+        "magazine"
+      ],
+      "district": "Wan Chai",
+      "address": "1 St Francis Yard, Wan Chai",
+      "lat": 22.2761,
+      "lng": 114.169279,
+      "why": "La boutique du magazine Monocle, dans la jolie ruelle de St Francis Yard (Star Street).",
+      "order": [],
+      "source": {
+        "account": "@11blab",
+        "url": "https://www.instagram.com/p/DgnEzn6iKXU/"
+      }
+    },
+    {
+      "id": "tak-yu",
+      "name": "Tak Yu Restaurant",
+      "type": "food",
+      "tags": [
+        "cha chaan teng"
+      ],
+      "district": "Wan Chai",
+      "address": "G/F, 17-18 St Francis Yard, Wan Chai",
+      "lat": 22.276113,
+      "lng": 114.169047,
+      "why": "Cha chaan teng de quartier à deux pas de la Monocle Shop ; un des favoris des auteurs du carnet.",
+      "order": [],
+      "source": {
+        "account": "@11blab",
+        "url": "https://www.instagram.com/p/DgnEzn6iKXU/"
+      }
+    },
+    {
+      "id": "teemtonefai",
+      "name": "TEEMTONEfai",
+      "type": "food",
+      "tags": [
+        "gelato",
+        "près de l'hôtel"
+      ],
+      "district": "Sheung Wan",
+      "address": "19 Upper Lascar Row (Cat Street), Tai Ping Shan",
+      "lat": 22.284769,
+      "lng": 114.149863,
+      "why": "Gelato aux parfums hongkongais, juste à côté de Halfway Coffee sur Cat Street.",
+      "order": [
+        "Riz violet aux dattes rouges"
+      ],
+      "source": {
+        "account": "@11blab",
+        "url": "https://www.instagram.com/p/DgnEzn6iKXU/"
+      }
+    },
+    {
+      "id": "la-parrilla-xpress",
+      "name": "La Parrilla Steakhouse Xpress (Soho)",
+      "type": "food",
+      "tags": [
+        "steak",
+        "bon plan"
+      ],
+      "district": "Central",
+      "address": "Shop 3, 28 Elgin Street, SoHo, Central",
+      "lat": 22.281788,
+      "lng": 114.152528,
+      "why": "Formule steak-frites avec entrée : 138 HKD le midi, 168 HKD le soir.",
+      "warning": "Ne pas confondre avec La Parrilla Argentinian Steak House : la formule n'existe qu'à la version « Xpress ».",
+      "order": [
+        "Rump steak (Filete de Cuadril)"
+      ],
+      "source": {
+        "account": "@winnieinhk_",
+        "url": "https://www.instagram.com/p/DhLJVaGyo3x/"
+      }
+    },
+    {
+      "id": "the-captains",
+      "name": "The Captains",
+      "type": "food",
+      "tags": [
+        "pâtes",
+        "steak"
+      ],
+      "district": "Causeway Bay",
+      "address": "World Wide Trade Centre (WWWTC) mall, 280 Gloucester Road, Causeway Bay",
+      "lat": 22.28195,
+      "lng": 114.184173,
+      "approx": true,
+      "warning": "Point placé sur le centre commercial ; le restaurant est à l'intérieur.",
+      "why": "Pâtes à la tomate et steak recommandés (le steak part vite).",
+      "order": [
+        "Pâtes à la tomate",
+        "Steak"
+      ],
+      "source": {
+        "account": "@itsaudreychow",
+        "url": "https://www.instagram.com/p/Dg_z4t7hPy8/"
+      }
+    },
+    {
+      "id": "hop-lee-hung-kee",
+      "name": "Hop Lee Hung Kee",
+      "nameZh": "合利（洪記）茶賓廳",
+      "type": "food",
+      "tags": [
+        "cha chaan teng",
+        "rétro",
+        "esprit Mido"
+      ],
+      "district": "Tuen Mun",
+      "address": "38 Lam Tei Main Street, Tuen Mun (Nouveaux Territoires)",
+      "lat": 22.418968,
+      "lng": 113.983883,
+      "why": "Rare cha chaan teng indépendant resté dans son jus. Classiques : oie rôtie avec nouilles instantanées, French toast épais, yuen yeung.",
+      "warning": "Loin : compter plus d'1 h depuis l'hôtel (MTR jusqu'à Tuen Mun / Siu Hong puis Light Rail jusqu'à Lam Tei). À combiner avec une sortie dans les Nouveaux Territoires.",
+      "order": [
+        "Oie rôtie + nouilles instantanées",
+        "French toast",
+        "Yuen yeung"
+      ],
+      "source": {
+        "account": "@___dayswithme",
+        "url": "https://www.instagram.com/p/DhNuUvqTPGC/"
+      }
+    },
+    {
+      "id": "happy-valley-recreation-ground",
+      "name": "Happy Valley Recreation Ground",
+      "type": "photo",
+      "tags": [
+        "hippodrome",
+        "sport",
+        "vue"
+      ],
+      "district": "Happy Valley",
+      "address": "Sports Road, Happy Valley",
+      "lat": 22.271699,
+      "lng": 114.183077,
+      "why": "Les terrains de foot au milieu de l'hippodrome, encerclés par les tours : vue spectaculaire. On peut aussi y courir et utiliser les barres de fitness.",
+      "warning": "Les mercredis soir de courses (saison sept.-juil.), l'intérieur est fermé au public, mais les courses se regardent depuis les tribunes.",
+      "order": [],
+      "source": {
+        "account": "@pitchhunters",
+        "url": "https://www.instagram.com/p/Dg0WuhPu1Ww/"
       }
     }
   ]
